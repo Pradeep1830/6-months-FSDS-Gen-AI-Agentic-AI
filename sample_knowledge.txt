@@ -1,0 +1,7 @@
+Generative AI is a branch of artificial intelligence that can create new content such as text, images, audio, and code.
+A large language model (LLM) is trained on large amounts of text and learns patterns that help it understand and generate language.
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation. A RAG system retrieves relevant information from an external knowledge source and provides it to a language model as context.
+Embeddings are numerical representations of text. Texts with related meanings can have vectors that are close together in an embedding space.
+A vector database stores vectors and supports similarity search. FAISS is a library for efficient similarity search over dense vectors.
+LangChain is a framework that helps developers compose applications around language models, prompts, retrievers, and other components.
+Prompt engineering is the practice of writing and refining instructions to guide a language model toward useful outputs.
